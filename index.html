@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GoGrabbit · Automatic proof that your ads ran</title>
+  <meta name="description" content="GoGrabbit pulls your live campaigns from Google Ad Manager, visits the real publisher pages, finds each creative and screenshots it. Every capture is filed in the Screenshot Vault, ready to send to the advertiser.">
+  <meta name="theme-color" content="#fbf8ef">
+  <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/courier-prime-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <svg class="thread" aria-hidden="true"><path class="thread-track"/><path class="thread-line"/><g class="thread-spurs"></g></svg>
+
+  <header class="masthead">
+    <a class="brand" href="#top" aria-label="GoGrabbit, back to top">
+      <img src="assets/logo.png" alt="GoGrabbit" width="121" height="34">
+    </a>
+    <p class="formno"><span class="formno-code">Form GG-1</span> Affidavit of performance</p>
+    <nav class="tabs" aria-label="Primary">
+      <a href="#how">How it works</a>
+      <a href="#vault">Vault</a>
+      <a href="#coverage">Coverage</a>
+      <a href="#delivery">Delivery</a>
+    </nav>
+    <a class="btn btn-sm" href="#demo">Request a demo</a>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <h1 class="display">Proof the ad ran. <span class="display-blue">Filed every morning.</span></h1>
+        <p class="lede">GoGrabbit reads your live campaigns from Google Ad Manager, opens the real publisher pages, finds each creative and takes the screenshot. Every capture lands in the Screenshot Vault, filed by advertiser, order and creative, ready for the client.</p>
+        <div class="signline" data-custody>
+          <svg class="sign-x" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3l14 14M17 3L3 17" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+          <a class="btn" href="#demo">Request a demo</a>
+          <a class="textlink" href="#how">See the chain of custody</a>
+        </div>
+        <p class="signed">Signed: <em>GoGrabbit</em>. Nobody on your team touched a screenshot.</p>
+      </div>
+
+      <figure class="stage" id="stage" aria-labelledby="stage-cap">
+        <div class="browser">
+          <div class="b-bar">
+            <span class="b-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="b-url"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M3 6V4a3 3 0 0 1 6 0v2M2 6h8v7H2z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span data-f="url">dailyharbor.example/city/ferry-terminal</span></span>
+            <span class="b-status" data-f="status" aria-hidden="true"><i></i><span>GoGrabbit · run 06:14</span></span>
+          </div>
+          <div class="b-view" aria-hidden="true">
+            <div class="page" data-theme="harbor">
+              <div class="pg-lb"><div class="slot slot-lb" data-slot="0"></div></div>
+              <header class="pg-mast"><span class="pg-name" data-f="mast">The Daily Harbor</span><span class="pg-nav" data-f="nav">City · Business · Sport · Culture · Weather</span></header>
+              <div class="pg-grid">
+                <article class="pg-art">
+                  <p class="pg-kick" data-f="section">City</p>
+                  <p class="pg-h" data-f="headline">Ferry terminal opens two weeks ahead of schedule</p>
+                  <p class="pg-by" data-f="byline">By Mara Lind · 6 min read</p>
+                  <p class="pg-p" data-f="p0"></p>
+                  <p class="pg-p" data-f="p1"></p>
+                  <div class="slot slot-mr" data-slot="1"></div>
+                  <p class="pg-p" data-f="p2"></p>
+                  <p class="pg-p" data-f="p3"></p>
+                </article>
+                <aside class="pg-side">
+                  <p class="pg-side-h">Most read</p>
+                  <ol class="pg-list" data-f="list"></ol>
+                  <div class="slot slot-mr" data-slot="2"></div>
+                  <p class="pg-side-h">Newsletter</p>
+                  <p class="pg-p pg-small">The morning briefing, in your inbox before the first ferry.</p>
+                </aside>
+              </div>
+            </div>
+            <div class="finder"><span class="finder-tag"></span></div>
+            <div class="flash"></div>
+          </div>
+        </div>
+
+        <div class="affidavit slip-card">
+          <span class="aff-under aff-under-canary" aria-hidden="true"></span><span class="aff-under aff-under-pink" aria-hidden="true"></span>
+          <div class="aff-head">
+            <span class="aff-title">Affidavit of performance</span>
+            <span class="aff-no">No. <b class="carbon" data-f="no">0412-118</b></span>
+          </div>
+          <div class="slip-body">
+            <dl class="aff-fields">
+              <div class="f"><dt>Advertiser</dt><dd><span class="v carbon" data-f="advertiser">Northwind Coffee Co.</span></dd></div>
+              <div class="f"><dt>Order</dt><dd><span class="v carbon" data-f="order">Q4 Holiday Blend</span></dd></div>
+              <div class="f"><dt>Creative</dt><dd><span class="v carbon" data-f="creative">300×250 · Warm up</span></dd></div>
+              <div class="f"><dt>Captured</dt><dd><span class="v carbon" data-f="when">07 Dec · 06:14</span></dd></div>
+              <div class="f f-wide"><dt>Filed to</dt><dd><span class="v carbon" data-f="filed">Vault / Northwind / Q4 Holiday Blend</span></dd></div>
+            </dl>
+            <div class="shot">
+              <svg class="clip" viewBox="0 0 28 72" aria-hidden="true"><path d="M8 62V14a6 6 0 0 1 12 0v44a10 10 0 0 1-20 0V20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+              <div class="shot-frame" aria-hidden="true"></div>
+            </div>
+          </div>
+          <div class="stamp stamp-captured" aria-hidden="true">Captured</div>
+        </div>
+
+        <figcaption id="stage-cap" class="aff-cap"><span>Sample run. Advertisers and sites are fictional.</span> <button class="aff-next" type="button">Next page</button></figcaption>
+      </figure>
+    </section>
+
+    <!-- HOW: chain of custody -->
+    <section class="custody-sec" id="how" aria-labelledby="how-h">
+      <div class="perf perf-white" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 id="how-h">Chain of custody, from line item to inbox.</h2>
+          <p>Each morning GoGrabbit works through the same five entries for every campaign that is live. Nobody has to ask.</p>
+        </div>
+        <ol class="ledger" data-custody>
+          <li class="entry">
+            <span class="entry-node" aria-hidden="true"></span>
+            <span class="entry-code">A</span>
+            <h3>Sync</h3>
+            <p>Pulls the campaigns, line items and creatives running today straight from Google Ad Manager.</p>
+            <span class="entry-out carbon">142 creatives to prove</span>
+          </li>
+          <li class="entry">
+            <span class="entry-node" aria-hidden="true"></span>
+            <span class="entry-code">B</span>
+            <h3>Visit</h3>
+            <p>Opens the real publisher pages where those line items serve. These are live pages, not a preview tool.</p>
+            <span class="entry-out carbon">dailyharbor.example …</span>
+          </li>
+          <li class="entry">
+            <span class="entry-node" aria-hidden="true"></span>
+            <span class="entry-code">C</span>
+            <h3>Find</h3>
+            <p>Locates your creative on the page among everything else that loaded around it.</p>
+            <span class="entry-out carbon">300×250 · in slot</span>
+          </li>
+          <li class="entry">
+            <span class="entry-node" aria-hidden="true"></span>
+            <span class="entry-code">D</span>
+            <h3>Capture &amp; file</h3>
+            <p>Takes the screenshot with the ad in place and files it in the Screenshot Vault under advertiser, order and creative.</p>
+            <span class="entry-out carbon">Vault / Northwind / Q4</span>
+          </li>
+          <li class="entry">
+            <span class="entry-node" aria-hidden="true"></span>
+            <span class="entry-code">E</span>
+            <h3>Send</h3>
+            <p>The proof goes to the advertiser as a PDF, PowerPoint or ZIP, or as a link that opens without a login.</p>
+            <span class="entry-out carbon">Sent · PDF</span>
+          </li>
+        </ol>
+        <p class="footnote">Sample entries. Counts and names are illustrative.</p>
+      </div>
+    </section>
+
+    <!-- THREE COPIES -->
+    <section class="copies" id="copies" aria-labelledby="copies-h">
+      <div class="wrap copies-grid">
+        <div class="copies-text">
+          <h2 id="copies-h">One capture. Three copies.</h2>
+          <p>Like the carbonless forms media has always run on, every capture serves three people at once, each with their own copy.</p>
+        </div>
+        <div class="set">
+          <p class="set-bind"><span>Form GG-1 · No. 0412-118</span><span>3-part set</span></p>
+          <ol class="sheets" aria-label="The three copies">
+            <li class="sheet sheet-white">
+              <a href="#vault">
+                <strong>The Vault keeps&nbsp;it</strong>
+                <span class="sheet-body">Filed by advertiser, order and creative, ready to find again.</span>
+                <span class="sheet-tag">Copy 1 · White</span>
+              </a>
+            </li>
+            <li class="sheet sheet-pink">
+              <a href="#coverage">
+                <strong>Ad-ops checks&nbsp;it</strong>
+                <span class="sheet-body">The Dashboard shows what was captured today and what is still missing.</span>
+                <span class="sheet-tag">Copy 2 · Pink</span>
+              </a>
+            </li>
+            <li class="sheet sheet-canary">
+              <a href="#delivery">
+                <strong>The advertiser gets&nbsp;it</strong>
+                <span class="sheet-body">PDF, PowerPoint, ZIP or a link that needs no login.</span>
+                <span class="sheet-tag">Copy 3 · Canary</span>
+              </a>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- VAULT -->
+    <section class="vault" id="vault" aria-labelledby="vault-h">
+      <div class="wrap vault-grid">
+        <div class="sec-head">
+          <h2 id="vault-h">Every screenshot, already filed.</h2>
+          <p>The Screenshot Vault sorts each capture the way your campaigns are already organized: advertiser, then order, then creative. When a client asks for last Tuesday's capture, you go straight to their advertiser, order and creative.</p>
+          <ul class="ticks">
+            <li>Organized straight from your Google Ad Manager structure</li>
+            <li>Each capture keeps its page, date and creative</li>
+            <li>Publishers can find their own campaigns</li>
+          </ul>
+        </div>
+
+        <div class="drawer" data-vault>
+          <div class="drawer-tabs" role="tablist" aria-label="Advertisers (sample)">
+            <button role="tab" id="vt-0" aria-selected="true" aria-controls="vp" data-adv="0">Northwind Coffee</button>
+            <button role="tab" id="vt-1" aria-selected="false" aria-controls="vp" data-adv="1" tabindex="-1">Halden Motors</button>
+            <button role="tab" id="vt-2" aria-selected="false" aria-controls="vp" data-adv="2" tabindex="-1">Lumen Bank</button>
+          </div>
+          <div class="drawer-body" id="vp" role="tabpanel" aria-labelledby="vt-0">
+            <p class="crumbs" data-custody><span data-crumb="adv">Northwind Coffee</span><span data-crumb="order">Q4 Holiday Blend</span><span data-crumb="creative">300×250 · Warm up v2</span></p>
+            <ul class="captures" data-captures>
+              <!-- filled by main.js; static fallback below -->
+              <li class="cap"><span class="cap-shot" data-tone="harbor"></span><span class="cap-site">dailyharbor.example</span><span class="cap-date carbon">07 Dec · 06:14</span></li>
+              <li class="cap"><span class="cap-shot" data-tone="ridge"></span><span class="cap-site">ridgetimes.example</span><span class="cap-date carbon">07 Dec · 06:16</span></li>
+              <li class="cap"><span class="cap-shot" data-tone="kitchen"></span><span class="cap-site">kitchenweekly.example</span><span class="cap-date carbon">07 Dec · 06:21</span></li>
+            </ul>
+            <p class="footnote">Sample Vault. Advertisers and sites are fictional.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COVERAGE (pink) -->
+    <section class="coverage" id="coverage" aria-labelledby="cov-h">
+      <div class="perf perf-onpink" aria-hidden="true"></div>
+      <div class="wrap cov-grid">
+        <div class="sec-head">
+          <h2 id="cov-h">Every morning, the gaps come to you.</h2>
+          <p>The Dashboard puts today's coverage on one sheet: what was captured and what is still missing. When a capture is missing, retake it on the spot or upload the screenshot yourself. Nothing goes quiet without someone seeing it.</p>
+        </div>
+
+        <div class="sheet-board" data-coverage>
+          <div class="board-head" data-custody>
+            <span class="board-title">Coverage · 07 Dec 2026</span>
+            <div class="counts">
+              <div class="count"><span class="count-label">Captured</span><span class="boxes carbon" data-count="captured" data-value="139">139</span></div>
+              <div class="count count-miss"><span class="count-label">Missing</span><span class="boxes" data-count="missing" data-value="3">3</span></div>
+            </div>
+          </div>
+          <table class="cov-table">
+            <caption class="sr-only">Sample coverage for today</caption>
+            <thead><tr><th scope="col">Creative</th><th scope="col">Publisher page</th><th scope="col">Status</th></tr></thead>
+            <tbody>
+              <tr data-state="ok"><td>Northwind · 300×250 Warm up v2</td><td class="mono">dailyharbor.example</td><td><span class="mini-stamp ok">Captured</span></td></tr>
+              <tr data-state="missing"><td>Halden Motors · 970×250 Winter Drive</td><td class="mono">ridgetimes.example</td><td><span class="act"><span class="mini-stamp miss">Missing</span><span class="acts"><button type="button" class="btn-ghost" data-retake>Retake</button><label class="btn-ghost">Upload<input type="file" accept="image/*" class="sr-only" data-upload></label></span></span></td></tr>
+              <tr data-state="ok"><td>Lumen Bank · 728×90 Save smarter</td><td class="mono">kitchenweekly.example</td><td><span class="mini-stamp ok">Captured</span></td></tr>
+              <tr data-state="missing"><td>Northwind · 320×50 Warm up mobile</td><td class="mono">dailyharbor.example</td><td><span class="act"><span class="mini-stamp miss">Missing</span><span class="acts"><button type="button" class="btn-ghost" data-retake>Retake</button><label class="btn-ghost">Upload<input type="file" accept="image/*" class="sr-only" data-upload></label></span></span></td></tr>
+              <tr data-state="missing"><td>Lumen Bank · 300×600 Rates</td><td class="mono">ridgetimes.example</td><td><span class="act"><span class="mini-stamp miss">Missing</span><span class="acts"><button type="button" class="btn-ghost" data-retake>Retake</button><label class="btn-ghost">Upload<input type="file" accept="image/*" class="sr-only" data-upload></label></span></span></td></tr>
+            </tbody>
+          </table>
+          <p class="board-foot"><span>Sample sheet. Try a retake.</span><span class="sr-only" aria-live="polite" data-cov-live></span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DELIVERY (canary) -->
+    <section class="delivery" id="delivery" aria-labelledby="del-h">
+      <div class="perf perf-oncanary" aria-hidden="true"></div>
+      <div class="wrap del-grid">
+        <div class="sec-head">
+          <h2 id="del-h">Ready for the advertiser, in the format they asked for.</h2>
+          <p>Publishers log in, find a campaign's screenshots and send them to the advertiser as a PDF report, a PowerPoint deck or a ZIP of the originals. Or they send one link the client opens without an account.</p>
+        </div>
+
+        <form class="slip" data-slip aria-label="Delivery format (sample)" onsubmit="return false">
+          <div class="slip-head" data-custody><span>Delivery slip</span><span class="carbon">Northwind · Q4 Holiday Blend</span></div>
+          <fieldset class="formats">
+            <legend class="sr-only">Send as</legend>
+            <label class="fmt"><input type="radio" name="fmt" value="pdf" checked><span class="box" aria-hidden="true"></span><span class="fmt-name">PDF report</span></label>
+            <label class="fmt"><input type="radio" name="fmt" value="pptx"><span class="box" aria-hidden="true"></span><span class="fmt-name">PowerPoint</span></label>
+            <label class="fmt"><input type="radio" name="fmt" value="zip"><span class="box" aria-hidden="true"></span><span class="fmt-name">ZIP of originals</span></label>
+            <label class="fmt"><input type="radio" name="fmt" value="link"><span class="box" aria-hidden="true"></span><span class="fmt-name">Share link</span></label>
+          </fieldset>
+          <div class="preview" data-preview aria-live="polite">
+            <div class="pv pv-pdf">
+              <div class="pv-page">
+                <p class="pv-title">Proof of performance</p>
+                <p class="pv-meta">Northwind Coffee Co. · Q4 Holiday Blend · 1–7 Dec 2026</p>
+                <div class="pv-thumbs"><span data-tone="harbor"></span><span data-tone="ridge"></span><span data-tone="kitchen"></span><span data-tone="harbor"></span></div>
+              </div>
+            </div>
+          </div>
+          <div class="slip-foot">
+            <button class="btn" type="button" data-send>Send to advertiser</button>
+            <span class="stamp stamp-sent" aria-hidden="true">Sent</span>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- THE OLD WAY -->
+    <section class="void" aria-labelledby="void-h">
+      <div class="perf perf-canary" aria-hidden="true"></div>
+      <div class="wrap void-grid">
+        <h2 id="void-h">The old way, voided.</h2>
+        <div class="void-sheet" data-custody>
+          <p class="void-title">Daily proof routine · by hand</p>
+          <ol class="void-list">
+            <li><s>Open the publisher site in a fresh browser</s></li>
+            <li><s>Refresh until the right creative rotates in</s></li>
+            <li><s>Screenshot, crop, rename to the client's convention</s></li>
+            <li><s>Paste into this week's deck, slide by slide</s></li>
+            <li><s>Repeat for every site, every creative, every day</s></li>
+          </ol>
+          <span class="stamp stamp-void" aria-hidden="true">Void</span>
+          <p class="void-note">GoGrabbit does every line of this on its own and keeps the result in one place.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEMO FORM -->
+    <section class="demo" id="demo" aria-labelledby="demo-h">
+      <div class="wrap demo-grid">
+        <div class="sec-head">
+          <h2 id="demo-h" class="display display-sm">Request a demo.</h2>
+          <p>Tell us a little about your setup. We'll get back to you to schedule a walkthrough of the Vault, the Dashboard and the exports.</p>
+        </div>
+
+        <form class="demo-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-demo novalidate>
+          <div class="df-head"><span>Form GG-2 · Demo request</span><span class="carbon">We reply by email</span></div>
+          <div class="df-grid">
+            <div class="fld">
+              <label for="f-name"><span class="n">1</span>Full name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+              <p class="err" id="e-name" hidden>Enter your name so we know who to reply to.</p>
+            </div>
+            <div class="fld">
+              <label for="f-email"><span class="n">2</span>Work email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required>
+              <p class="err" id="e-email" hidden>Enter a work email like name@company.com.</p>
+            </div>
+            <div class="fld fld-wide">
+              <label for="f-company"><span class="n">3</span>Company</label>
+              <input id="f-company" name="company" type="text" autocomplete="organization" required>
+              <p class="err" id="e-company" hidden>Enter your company name.</p>
+            </div>
+            <fieldset class="fld fld-role">
+              <legend><span class="n">4</span>You are</legend>
+              <div class="roles">
+                <label><input type="radio" name="role" value="ad-ops" checked><span>Ad-ops team</span></label>
+                <label><input type="radio" name="role" value="publisher"><span>Publisher</span></label>
+                <label><input type="radio" name="role" value="network"><span>Ad network</span></label>
+                <label><input type="radio" name="role" value="other"><span>Other</span></label>
+              </div>
+            </fieldset>
+            <div class="fld fld-wide">
+              <label for="f-msg"><span class="n">5</span>Anything we should know <em>(optional)</em></label>
+              <textarea id="f-msg" name="message" rows="3" placeholder="How many campaigns you run, how you prove delivery today…"></textarea>
+            </div>
+          </div>
+          <div class="df-foot" data-custody>
+            <button class="btn btn-lg" type="submit">Send request</button>
+            <p class="df-status" role="status" data-status></p>
+          </div>
+          <span class="stamp stamp-received" aria-hidden="true">Received</span>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-grid">
+      <img src="assets/logo.png" alt="GoGrabbit" width="121" height="34">
+      <p>Automatic proof that your ads ran, filed every morning.</p>
+      <p class="foot-copies"><span class="dot dot-white"></span>White: Vault <span class="dot dot-pink"></span>Pink: Ad-ops <span class="dot dot-canary"></span>Canary: Advertiser</p>
+      <p class="foot-legal">© 2026 GoGrabbit · Form GG-1, rev. 12/26. Google Ad Manager is a trademark of Google LLC.</p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,540 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T13:51:40+00:00",
+  "title": "Design System: GoGrabbit",
+  "extensions": {
+    "colorMeta": {
+      "white-copy": {
+        "role": "neutral",
+        "displayName": "White Copy",
+        "canonical": "oklch(97.9% 0.012 91.5)",
+        "tonalRamp": [
+          "oklch(15% 0.005 91.5)",
+          "oklch(25% 0.007 91.5)",
+          "oklch(35% 0.009 91.5)",
+          "oklch(45% 0.01 91.5)",
+          "oklch(55% 0.012 91.5)",
+          "oklch(65% 0.01 91.5)",
+          "oklch(80% 0.008 91.5)",
+          "oklch(95% 0.005 91.5)"
+        ]
+      },
+      "white-copy-shaded": {
+        "role": "neutral",
+        "displayName": "Shaded White",
+        "canonical": "oklch(94.1% 0.024 89)",
+        "tonalRamp": [
+          "oklch(15% 0.01 89)",
+          "oklch(25% 0.014 89)",
+          "oklch(35% 0.017 89)",
+          "oklch(45% 0.021 89)",
+          "oklch(55% 0.024 89)",
+          "oklch(65% 0.021 89)",
+          "oklch(80% 0.015 89)",
+          "oklch(95% 0.01 89)"
+        ]
+      },
+      "sheet-paper": {
+        "role": "neutral",
+        "displayName": "Sheet Paper",
+        "canonical": "oklch(99.3% 0.01 95)",
+        "tonalRamp": [
+          "oklch(15% 0.004 95)",
+          "oklch(25% 0.006 95)",
+          "oklch(35% 0.007 95)",
+          "oklch(45% 0.009 95)",
+          "oklch(55% 0.01 95)",
+          "oklch(65% 0.009 95)",
+          "oklch(80% 0.006 95)",
+          "oklch(95% 0.004 95)"
+        ]
+      },
+      "canary-copy": {
+        "role": "tertiary",
+        "displayName": "Canary Copy",
+        "canonical": "oklch(86.9% 0.163 96.6)",
+        "tonalRamp": [
+          "oklch(15% 0.068 96.6)",
+          "oklch(25% 0.092 96.6)",
+          "oklch(35% 0.116 96.6)",
+          "oklch(45% 0.139 96.6)",
+          "oklch(55% 0.163 96.6)",
+          "oklch(65% 0.139 96.6)",
+          "oklch(80% 0.104 96.6)",
+          "oklch(95% 0.068 96.6)"
+        ]
+      },
+      "canary-copy-deep": {
+        "role": "tertiary",
+        "displayName": "Canary Copy, Shaded",
+        "canonical": "oklch(82.5% 0.162 95)",
+        "tonalRamp": [
+          "oklch(15% 0.068 95)",
+          "oklch(25% 0.091 95)",
+          "oklch(35% 0.115 95)",
+          "oklch(45% 0.138 95)",
+          "oklch(55% 0.162 95)",
+          "oklch(65% 0.138 95)",
+          "oklch(80% 0.103 95)",
+          "oklch(95% 0.068 95)"
+        ]
+      },
+      "pink-copy": {
+        "role": "tertiary",
+        "displayName": "Pink Copy",
+        "canonical": "oklch(78.2% 0.107 4.1)",
+        "tonalRamp": [
+          "oklch(15% 0.045 4.1)",
+          "oklch(25% 0.06 4.1)",
+          "oklch(35% 0.076 4.1)",
+          "oklch(45% 0.091 4.1)",
+          "oklch(55% 0.107 4.1)",
+          "oklch(65% 0.091 4.1)",
+          "oklch(80% 0.068 4.1)",
+          "oklch(95% 0.045 4.1)"
+        ]
+      },
+      "pink-copy-deep": {
+        "role": "tertiary",
+        "displayName": "Pink Copy, Shaded",
+        "canonical": "oklch(73.6% 0.122 4)",
+        "tonalRamp": [
+          "oklch(15% 0.051 4)",
+          "oklch(25% 0.069 4)",
+          "oklch(35% 0.087 4)",
+          "oklch(45% 0.104 4)",
+          "oklch(55% 0.122 4)",
+          "oklch(65% 0.104 4)",
+          "oklch(80% 0.078 4)",
+          "oklch(95% 0.051 4)"
+        ]
+      },
+      "carbon-blue": {
+        "role": "primary",
+        "displayName": "Carbon Blue",
+        "canonical": "oklch(43.1% 0.193 266.2)",
+        "tonalRamp": [
+          "oklch(15% 0.081 266.2)",
+          "oklch(25% 0.109 266.2)",
+          "oklch(35% 0.137 266.2)",
+          "oklch(45% 0.165 266.2)",
+          "oklch(55% 0.193 266.2)",
+          "oklch(65% 0.165 266.2)",
+          "oklch(80% 0.123 266.2)",
+          "oklch(95% 0.081 266.2)"
+        ]
+      },
+      "carbon-blue-deep": {
+        "role": "primary",
+        "displayName": "Deep Carbon Blue",
+        "canonical": "oklch(35.4% 0.157 266)",
+        "tonalRamp": [
+          "oklch(15% 0.066 266)",
+          "oklch(25% 0.088 266)",
+          "oklch(35% 0.111 266)",
+          "oklch(45% 0.134 266)",
+          "oklch(55% 0.157 266)",
+          "oklch(65% 0.134 266)",
+          "oklch(80% 0.1 266)",
+          "oklch(95% 0.066 266)"
+        ]
+      },
+      "dropout-red": {
+        "role": "secondary",
+        "displayName": "Drop-out Red",
+        "canonical": "oklch(54.2% 0.186 27.7)",
+        "tonalRamp": [
+          "oklch(15% 0.078 27.7)",
+          "oklch(25% 0.105 27.7)",
+          "oklch(35% 0.132 27.7)",
+          "oklch(45% 0.159 27.7)",
+          "oklch(55% 0.186 27.7)",
+          "oklch(65% 0.159 27.7)",
+          "oklch(80% 0.118 27.7)",
+          "oklch(95% 0.078 27.7)"
+        ]
+      },
+      "dropout-red-on-pink": {
+        "role": "secondary",
+        "displayName": "Drop-out Red on Pink",
+        "canonical": "oklch(37.4% 0.133 10.2)",
+        "tonalRamp": [
+          "oklch(15% 0.056 10.2)",
+          "oklch(25% 0.075 10.2)",
+          "oklch(35% 0.094 10.2)",
+          "oklch(45% 0.114 10.2)",
+          "oklch(55% 0.133 10.2)",
+          "oklch(65% 0.114 10.2)",
+          "oklch(80% 0.085 10.2)",
+          "oklch(95% 0.056 10.2)"
+        ]
+      },
+      "dropout-red-on-canary": {
+        "role": "secondary",
+        "displayName": "Drop-out Red on Canary",
+        "canonical": "oklch(45.4% 0.126 46.7)",
+        "tonalRamp": [
+          "oklch(15% 0.053 46.7)",
+          "oklch(25% 0.071 46.7)",
+          "oklch(35% 0.089 46.7)",
+          "oklch(45% 0.108 46.7)",
+          "oklch(55% 0.126 46.7)",
+          "oklch(65% 0.108 46.7)",
+          "oklch(80% 0.08 46.7)",
+          "oklch(95% 0.053 46.7)"
+        ]
+      },
+      "form-rule": {
+        "role": "secondary",
+        "displayName": "Form Rule (red at 55%)",
+        "canonical": "oklch(54.2% 0.186 27.7 / 0.55)",
+        "tonalRamp": [
+          "oklch(15% 0.078 27.7)",
+          "oklch(25% 0.105 27.7)",
+          "oklch(35% 0.132 27.7)",
+          "oklch(45% 0.159 27.7)",
+          "oklch(55% 0.186 27.7)",
+          "oklch(65% 0.159 27.7)",
+          "oklch(80% 0.118 27.7)",
+          "oklch(95% 0.078 27.7)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(20.2% 0.008 285.7)",
+        "tonalRamp": [
+          "oklch(15% 0.003 285.7)",
+          "oklch(25% 0.005 285.7)",
+          "oklch(35% 0.006 285.7)",
+          "oklch(45% 0.007 285.7)",
+          "oklch(55% 0.008 285.7)",
+          "oklch(65% 0.007 285.7)",
+          "oklch(80% 0.005 285.7)",
+          "oklch(95% 0.003 285.7)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Ink Soft",
+        "canonical": "oklch(29.5% 0.008 90)",
+        "tonalRamp": [
+          "oklch(15% 0.003 90)",
+          "oklch(25% 0.005 90)",
+          "oklch(35% 0.006 90)",
+          "oklch(45% 0.007 90)",
+          "oklch(55% 0.008 90)",
+          "oklch(65% 0.007 90)",
+          "oklch(80% 0.005 90)",
+          "oklch(95% 0.003 90)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Ledger Brown",
+        "canonical": "oklch(43.1% 0.028 93.6)",
+        "tonalRamp": [
+          "oklch(15% 0.012 93.6)",
+          "oklch(25% 0.016 93.6)",
+          "oklch(35% 0.02 93.6)",
+          "oklch(45% 0.024 93.6)",
+          "oklch(55% 0.028 93.6)",
+          "oklch(65% 0.024 93.6)",
+          "oklch(80% 0.018 93.6)",
+          "oklch(95% 0.012 93.6)"
+        ]
+      },
+      "stamp-green": {
+        "role": "status",
+        "displayName": "Stamp Green",
+        "canonical": "oklch(51.1% 0.129 150.2)",
+        "tonalRamp": [
+          "oklch(15% 0.054 150.2)",
+          "oklch(25% 0.073 150.2)",
+          "oklch(35% 0.091 150.2)",
+          "oklch(45% 0.11 150.2)",
+          "oklch(55% 0.129 150.2)",
+          "oklch(65% 0.11 150.2)",
+          "oklch(80% 0.082 150.2)",
+          "oklch(95% 0.054 150.2)"
+        ]
+      },
+      "void-red": {
+        "role": "status",
+        "displayName": "Void Red",
+        "canonical": "oklch(48.5% 0.186 20.2)",
+        "tonalRamp": [
+          "oklch(15% 0.078 20.2)",
+          "oklch(25% 0.105 20.2)",
+          "oklch(35% 0.132 20.2)",
+          "oklch(45% 0.159 20.2)",
+          "oklch(55% 0.186 20.2)",
+          "oklch(65% 0.159 20.2)",
+          "oklch(80% 0.118 20.2)",
+          "oklch(95% 0.078 20.2)"
+        ]
+      },
+      "error-red": {
+        "role": "status",
+        "displayName": "Error Red",
+        "canonical": "oklch(43.9% 0.17 19)",
+        "tonalRamp": [
+          "oklch(15% 0.071 19)",
+          "oklch(25% 0.096 19)",
+          "oklch(35% 0.121 19)",
+          "oklch(45% 0.145 19)",
+          "oklch(55% 0.17 19)",
+          "oklch(65% 0.145 19)",
+          "oklch(80% 0.108 19)",
+          "oklch(95% 0.071 19)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero form title; second line in carbon blue. Echoes the wordmark."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section heads."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Ledger entries and copy-sheet titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, 34 to 36em measure."
+      },
+      "label": {
+        "displayName": "Preprinted Label",
+        "purpose": "Uppercase form labels, form numbers, column heads and tags, always in a drop-out red."
+      },
+      "carbon": {
+        "displayName": "Carbon",
+        "purpose": "Filled-in values, inputs, URLs, breadcrumbs and counts, always carbon blue."
+      },
+      "stamp": {
+        "displayName": "Stamp",
+        "purpose": "Rubber-stamp status verbs only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sheet-lift",
+        "value": "0 1px 1px rgba(60, 40, 10, .06), 0 18px 40px -18px rgba(60, 40, 10, .35)",
+        "purpose": "A document resting on the white ground."
+      },
+      {
+        "name": "sheet-lift-pink",
+        "value": "0 26px 50px -30px rgba(90, 10, 30, .6)",
+        "purpose": "A document on the pink copy."
+      },
+      {
+        "name": "sheet-lift-canary",
+        "value": "0 26px 50px -30px rgba(90, 60, 0, .6)",
+        "purpose": "A document on the canary copy."
+      },
+      {
+        "name": "clipped-print",
+        "value": "0 6px 16px -10px rgba(0, 0, 0, .45)",
+        "purpose": "Screenshots and publisher pages paperclipped to a form."
+      },
+      {
+        "name": "carbon-button",
+        "value": "0 1px 0 rgba(10, 20, 70, .35), 0 10px 22px -12px rgba(31, 63, 184, .7)",
+        "purpose": "Primary button edge and blue cast."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-paper",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Shared ease for slips, sheet fans, reveals and hovers."
+      },
+      {
+        "name": "ease-thunk",
+        "value": "cubic-bezier(.55, 0, .85, .35)",
+        "purpose": "Stamps landing: accelerating, hard stop, 0.38 to 0.45s from 2x scale."
+      },
+      {
+        "name": "type-on",
+        "value": "steps(n) at 32ms per character",
+        "purpose": "Values typing into form fields."
+      },
+      {
+        "name": "jolt",
+        "value": "0.3s ease-out, 3px drop",
+        "purpose": "The sheet under a stamp at impact."
+      },
+      {
+        "name": "tear",
+        "value": "1s ease-paper, staggered 0 / .1s / .25s",
+        "purpose": "The three copies tearing apart from the set."
+      },
+      {
+        "name": "count-roll",
+        "value": "45ms per tick, settling left to right",
+        "purpose": "Counts typing into digit boxes."
+      },
+      {
+        "name": "custody-draw",
+        "value": "scroll-linked, head at 72% of viewport",
+        "purpose": "The custody thread drawing down the margin; nodes fill when reached."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "all durations .01ms, no delays",
+        "purpose": "Everything settles at once into its finished state."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "900px"
+      },
+      {
+        "name": "lg",
+        "value": "1100px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Carbon-blue action with a trailing rule; the one call to action, on the signature line and the demo form.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Request a demo</a>",
+      "css": ":host{--white:#fbf8ef;--white-2:#f2ecdc;--canary:#f3d33b;--pink:#f29bb0;--blue:#1f3fb8;--blue-deep:#172f8c;--red:#c4302a;--red-pink:#761330;--red-canary:#8c3a00;--ink:#16161a;--muted:#55503f;--rule:rgba(196,48,42,.55);--display:'Archivo','Helvetica Neue',Arial,sans-serif;--label:'Archivo Narrow','Arial Narrow',sans-serif;--mono:'Courier Prime','Courier New',monospace;--ease:cubic-bezier(.16,1,.3,1);} .ds-btn{display:inline-flex;align-items:center;gap:.6em;min-height:52px;padding:0 26px;background:var(--blue);color:#fff;border:0;border-radius:3px;font:800 1rem/1 var(--display);letter-spacing:-.005em;text-decoration:none;box-shadow:0 1px 0 rgba(10,20,70,.35),0 10px 22px -12px rgba(31,63,184,.7);transition:transform .18s var(--ease),box-shadow .18s var(--ease),background-color .18s}.ds-btn::after{content:'';width:18px;height:2px;background:currentColor;transition:width .25s var(--ease)}.ds-btn:hover{background:var(--blue-deep);transform:translateY(-1px);box-shadow:0 2px 0 rgba(10,20,70,.35),0 16px 26px -12px rgba(31,63,184,.75)}.ds-btn:hover::after{width:26px}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Small row action (Retake, Upload) on a form sheet; inverts to ink on hover.",
+      "html": "<button class=\"ds-ghost\" type=\"button\">Retake</button>",
+      "css": ":host{--white:#fbf8ef;--white-2:#f2ecdc;--canary:#f3d33b;--pink:#f29bb0;--blue:#1f3fb8;--blue-deep:#172f8c;--red:#c4302a;--red-pink:#761330;--red-canary:#8c3a00;--ink:#16161a;--muted:#55503f;--rule:rgba(196,48,42,.55);--display:'Archivo','Helvetica Neue',Arial,sans-serif;--label:'Archivo Narrow','Arial Narrow',sans-serif;--mono:'Courier Prime','Courier New',monospace;--ease:cubic-bezier(.16,1,.3,1);} .ds-ghost{display:inline-flex;align-items:center;min-height:32px;padding:0 10px;background:#fff;border:1px solid rgba(138,28,54,.5);border-radius:3px;font:700 .8rem/1 var(--display);color:var(--ink);cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}.ds-ghost:hover{background:var(--ink);color:#fff;border-color:var(--ink)}.ds-ghost:focus-visible{outline:3px solid var(--blue);outline-offset:2px}"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Secondary action with a drop-out red underline.",
+      "html": "<a class=\"ds-textlink\" href=\"#\">See the chain of custody</a>",
+      "css": ":host{--white:#fbf8ef;--white-2:#f2ecdc;--canary:#f3d33b;--pink:#f29bb0;--blue:#1f3fb8;--blue-deep:#172f8c;--red:#c4302a;--red-pink:#761330;--red-canary:#8c3a00;--ink:#16161a;--muted:#55503f;--rule:rgba(196,48,42,.55);--display:'Archivo','Helvetica Neue',Arial,sans-serif;--label:'Archivo Narrow','Arial Narrow',sans-serif;--mono:'Courier Prime','Courier New',monospace;--ease:cubic-bezier(.16,1,.3,1);} .ds-textlink{color:var(--ink);font:700 1.0625rem/1.6 var(--display);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px;text-decoration-color:var(--red);transition:text-underline-offset .2s var(--ease),color .2s}.ds-textlink:hover{color:var(--blue);text-underline-offset:7px}.ds-textlink:focus-visible{outline:3px solid var(--blue);outline-offset:3px}"
+    },
+    {
+      "name": "Numbered Form Field",
+      "kind": "input",
+      "refersTo": "form-field",
+      "description": "Ruled field box with a numbered red label; values type in as carbon-blue mono.",
+      "html": "<div class=\"ds-fld\"><label for=\"ds-f1\"><span class=\"ds-n\">1</span>Full name</label><input id=\"ds-f1\" type=\"text\" value=\"Dana Ruiz\"></div>",
+      "css": ":host{--white:#fbf8ef;--white-2:#f2ecdc;--canary:#f3d33b;--pink:#f29bb0;--blue:#1f3fb8;--blue-deep:#172f8c;--red:#c4302a;--red-pink:#761330;--red-canary:#8c3a00;--ink:#16161a;--muted:#55503f;--rule:rgba(196,48,42,.55);--display:'Archivo','Helvetica Neue',Arial,sans-serif;--label:'Archivo Narrow','Arial Narrow',sans-serif;--mono:'Courier Prime','Courier New',monospace;--ease:cubic-bezier(.16,1,.3,1);} .ds-fld{padding:12px 18px 14px;background:#fffdf6;border:1px solid var(--rule);max-width:360px}.ds-fld:focus-within{background:rgba(243,211,59,.16)}.ds-fld label{display:flex;align-items:center;gap:8px;font:700 .72rem/1 var(--label);text-transform:uppercase;letter-spacing:.12em;color:var(--red)}.ds-n{display:inline-grid;place-items:center;width:18px;height:18px;border:1px solid var(--red);font-size:.68rem;letter-spacing:0}.ds-fld input{display:block;width:100%;margin-top:8px;padding:6px 0 4px;background:transparent;border:0;border-bottom:1.5px dashed rgba(31,63,184,.4);border-radius:0;font:400 1.1rem/1.4 var(--mono);color:var(--blue);outline:none;transition:border-color .2s,background-color .2s}.ds-fld input:hover{border-bottom-color:var(--blue)}.ds-fld input:focus{border-bottom:1.5px solid var(--blue);background:rgba(31,63,184,.05)}"
+    },
+    {
+      "name": "Role Chip",
+      "kind": "chip",
+      "refersTo": "role-chip",
+      "description": "Single-choice pill in the demo form; fills carbon blue when chosen.",
+      "html": "<div class=\"ds-roles\"><label><input type=\"radio\" name=\"ds-r\" checked><span>Ad-ops team</span></label><label><input type=\"radio\" name=\"ds-r\"><span>Publisher</span></label></div>",
+      "css": ":host{--white:#fbf8ef;--white-2:#f2ecdc;--canary:#f3d33b;--pink:#f29bb0;--blue:#1f3fb8;--blue-deep:#172f8c;--red:#c4302a;--red-pink:#761330;--red-canary:#8c3a00;--ink:#16161a;--muted:#55503f;--rule:rgba(196,48,42,.55);--display:'Archivo','Helvetica Neue',Arial,sans-serif;--label:'Archivo Narrow','Arial Narrow',sans-serif;--mono:'Courier Prime','Courier New',monospace;--ease:cubic-bezier(.16,1,.3,1);} .ds-roles{display:flex;gap:8px}.ds-roles label{cursor:pointer;font:600 .95rem/1 var(--display);color:var(--ink)}.ds-roles input{position:absolute;opacity:0}.ds-roles span{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1.5px solid rgba(196,48,42,.45);border-radius:999px;transition:background-color .2s,color .2s,border-color .2s}.ds-roles label:hover span{border-color:var(--blue)}.ds-roles input:checked+span{background:var(--blue);border-color:var(--blue);color:#fff}.ds-roles input:focus-visible+span{outline:3px solid var(--blue);outline-offset:2px}"
+    },
+    {
+      "name": "Masthead Tabs",
+      "kind": "nav",
+      "refersTo": "masthead-tab",
+      "description": "File-folder tabs hanging on the form header rule; the current section is raised in white copy.",
+      "html": "<nav class=\"ds-tabs\"><a href=\"#\" aria-current=\"true\">How it works</a><a href=\"#\">Vault</a><a href=\"#\">Coverage</a></nav>",
+      "css": ":host{--white:#fbf8ef;--white-2:#f2ecdc;--canary:#f3d33b;--pink:#f29bb0;--blue:#1f3fb8;--blue-deep:#172f8c;--red:#c4302a;--red-pink:#761330;--red-canary:#8c3a00;--ink:#16161a;--muted:#55503f;--rule:rgba(196,48,42,.55);--display:'Archivo','Helvetica Neue',Arial,sans-serif;--label:'Archivo Narrow','Arial Narrow',sans-serif;--mono:'Courier Prime','Courier New',monospace;--ease:cubic-bezier(.16,1,.3,1);} .ds-tabs{display:flex;gap:4px;align-items:flex-end;border-bottom:1px solid var(--rule);background:var(--white);padding:8px 12px 0}.ds-tabs a{padding:11px 16px;font:600 .95rem/1 var(--display);color:var(--ink);text-decoration:none;background:var(--white-2);border:1px solid var(--rule);border-bottom:0;border-radius:4px 4px 0 0;margin-bottom:-1px;transition:background-color .2s,color .2s,padding .2s var(--ease)}.ds-tabs a:hover{background:#fffdf6;color:var(--blue)}.ds-tabs a[aria-current='true']{color:var(--blue);background:var(--white);padding-top:14px}.ds-tabs a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}"
+    },
+    {
+      "name": "Rubber Stamp",
+      "kind": "custom",
+      "refersTo": "stamp",
+      "description": "Grain-masked double-bordered status verb, multiplied onto the paper; lands with the thunk.",
+      "html": "<div class=\"ds-paper\"><span class=\"ds-stamp\">Captured</span><span class=\"ds-stamp ds-sent\">Sent</span></div>",
+      "css": ":host{--white:#fbf8ef;--white-2:#f2ecdc;--canary:#f3d33b;--pink:#f29bb0;--blue:#1f3fb8;--blue-deep:#172f8c;--red:#c4302a;--red-pink:#761330;--red-canary:#8c3a00;--ink:#16161a;--muted:#55503f;--rule:rgba(196,48,42,.55);--display:'Archivo','Helvetica Neue',Arial,sans-serif;--label:'Archivo Narrow','Arial Narrow',sans-serif;--mono:'Courier Prime','Courier New',monospace;--ease:cubic-bezier(.16,1,.3,1);} .ds-paper{display:flex;gap:28px;padding:28px;background:#fffdf6;border:1px solid var(--rule)}.ds-stamp{display:inline-block;padding:6px 14px 5px;font:700 1.5rem/1 var(--label);letter-spacing:.14em;text-transform:uppercase;border:3px double currentColor;border-radius:4px;color:#1a7a3c;transform:rotate(-9deg);mix-blend-mode:multiply;animation:ds-thunk .42s cubic-bezier(.55,0,.85,.35) both}.ds-sent{color:var(--blue);transform:rotate(-7deg)}@keyframes ds-thunk{from{opacity:0;transform:rotate(-14deg) scale(2.1)}}@media (prefers-reduced-motion:reduce){.ds-stamp{animation:none}}"
+    },
+    {
+      "name": "Count Boxes",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Counts set digit by digit in ruled mono boxes; the missing count prints in red.",
+      "html": "<div class=\"ds-counts\"><span class=\"ds-cl\">Captured</span><span class=\"ds-boxes\"><i>1</i><i>3</i><i>9</i></span><span class=\"ds-cl\">Missing</span><span class=\"ds-boxes ds-miss\"><i>0</i><i>0</i><i>3</i></span></div>",
+      "css": ":host{--white:#fbf8ef;--white-2:#f2ecdc;--canary:#f3d33b;--pink:#f29bb0;--blue:#1f3fb8;--blue-deep:#172f8c;--red:#c4302a;--red-pink:#761330;--red-canary:#8c3a00;--ink:#16161a;--muted:#55503f;--rule:rgba(196,48,42,.55);--display:'Archivo','Helvetica Neue',Arial,sans-serif;--label:'Archivo Narrow','Arial Narrow',sans-serif;--mono:'Courier Prime','Courier New',monospace;--ease:cubic-bezier(.16,1,.3,1);} .ds-counts{display:flex;align-items:center;gap:10px;padding:16px 20px;background:#fdeef2}.ds-cl{font:700 .7rem/1 var(--label);text-transform:uppercase;letter-spacing:.12em;color:var(--red-pink);margin-left:12px}.ds-boxes{display:inline-flex;font:700 1.35rem/1 var(--mono);color:var(--blue)}.ds-boxes i{font-style:normal;display:inline-grid;place-items:center;width:1.25em;height:1.55em;border:1px solid rgba(138,28,54,.5);margin-left:-1px;background:#fff7f9}.ds-miss{color:var(--red-pink)}"
+    },
+    {
+      "name": "Perforated Copy Sheet",
+      "kind": "card",
+      "refersTo": "",
+      "description": "A copy of the form set: perforation along the top, ruled carbon lines, red copy tag.",
+      "html": "<a class=\"ds-sheet\" href=\"#\"><strong>Ad-ops checks it</strong><span class=\"ds-body\">The Dashboard shows what was captured today.</span><span class=\"ds-tag\">Copy 2 · Pink</span></a>",
+      "css": ":host{--white:#fbf8ef;--white-2:#f2ecdc;--canary:#f3d33b;--pink:#f29bb0;--blue:#1f3fb8;--blue-deep:#172f8c;--red:#c4302a;--red-pink:#761330;--red-canary:#8c3a00;--ink:#16161a;--muted:#55503f;--rule:rgba(196,48,42,.55);--display:'Archivo','Helvetica Neue',Arial,sans-serif;--label:'Archivo Narrow','Arial Narrow',sans-serif;--mono:'Courier Prime','Courier New',monospace;--ease:cubic-bezier(.16,1,.3,1);} .ds-sheet{position:relative;display:flex;flex-direction:column;gap:14px;max-width:300px;padding:30px 22px 18px;background:var(--pink);border:1px solid rgba(118,19,48,.4);color:var(--ink);text-decoration:none;box-shadow:0 1px 1px rgba(60,40,10,.08),0 18px 34px -20px rgba(60,40,10,.45);transition:transform .35s var(--ease),box-shadow .35s var(--ease)}.ds-sheet::before{content:'';position:absolute;left:0;right:0;top:12px;height:6px;background:radial-gradient(circle at 4px 3px,var(--white) 2px,transparent 2.6px) 0 0/10px 6px repeat-x}.ds-sheet:hover{transform:translateY(6px) rotate(.4deg)}.ds-sheet:focus-visible{outline:3px solid var(--blue);outline-offset:3px}.ds-sheet strong{margin-top:8px;font:900 1.55rem/1.05 var(--display);letter-spacing:-.03em}.ds-body{font:400 .98rem/34px var(--mono);color:var(--blue-deep);background:repeating-linear-gradient(to bottom,transparent 0 32px,rgba(118,19,48,.25) 32px 33px,transparent 33px 34px)}.ds-tag{font:700 .72rem/1 var(--label);text-transform:uppercase;letter-spacing:.14em;color:var(--red-pink)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Affidavit of Performance",
+    "overview": "The site is a carbonless multi-part form set. Every surface is a copy of the same form: the white copy is the ground, and the canary and pink copies take over whole sections at full strength. The form's own furniture (drop-out red rules, numbered field boxes, tiny condensed caps, the form number, perforated tear lines) carries the structure. Anything that has been *filled in* arrives as a blue carbon impression in a typewriter mono. The page reads as paperwork that completed itself.\n\nDensity is a working form's: ruled boxes, tight labels, generous section breathing between copies. Depth is paper on paper (a sheet lifted off the desk, a screenshot paperclipped to it, a set of copies fanned under a binding strip), never glass or glow. One continuous carbon-blue custody line runs down the page margin, from the hero signature line to the demo form, and spurs out to each document it vouches for. Motion is clerical: type-on, stamp thunk, sheets tearing apart. Under reduced motion all of it settles at once into its finished state.\n\nThe heavy grotesk display echoes the black wordmark of the logo; the rabbit tile sits in the masthead and on the footer's white tile.",
+    "keyCharacteristics": [
+      "Three paper copies (white, canary, pink) as the only grounds; canary is committed at page scale.",
+      "Form ink is drop-out red, re-mixed darker per ground so it always reads.",
+      "Filled-in values are carbon blue in Courier Prime; nothing else uses the mono.",
+      "Rubber stamps, perforations, paperclips and numbered field boxes are the component kit.",
+      "One custody thread in carbon blue ties the page together."
+    ],
+    "rules": [
+      {
+        "name": "The Two Inks Rule",
+        "body": "Red is what was printed; blue is what was filled in. A label, rule or form number is red. A value, a date, a URL, a count or a mark made by GoGrabbit is blue. Never swap them.",
+        "section": "colors"
+      },
+      {
+        "name": "The Re-mixed Ink Rule",
+        "body": "On canary and pink copies, red and blue switch to their per-ground variants (`dropout-red-on-canary`, `dropout-red-on-pink`, `carbon-blue-deep`). The base inks are for white and sheet-paper grounds only.",
+        "section": "colors"
+      },
+      {
+        "name": "The Whole Copy Rule",
+        "body": "Canary and pink are section grounds at full strength, run edge to edge, joined by a perforation. They are not badges or accent stripes. The only washes are functional: the 16% canary on a focused field, the 28% pink on a missing row, and canary text selection.",
+        "section": "colors"
+      },
+      {
+        "name": "The Carbon Only Rule",
+        "body": "Courier Prime is reserved for values that were entered. Headings, buttons and running copy never use it.",
+        "section": "typography"
+      },
+      {
+        "name": "The Preprinted Caps Rule",
+        "body": "Uppercase tracking belongs to Archivo Narrow at label size. Display and body are never set in caps.",
+        "section": "typography"
+      },
+      {
+        "name": "The Paper Stack Rule",
+        "body": "Anything that is a document gets a sheet lift and may rotate up to about 1.2 degrees; anything that is a control stays flat. The canary and pink copies peek out from under the hero affidavit, offset and rotated, to show it is a set.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** print every label, rule and form number in drop-out red, and every filled-in value in carbon blue Courier Prime.",
+      "**Do** switch to `dropout-red-on-pink`, `dropout-red-on-canary` and `carbon-blue-deep` on the colored copies.",
+      "**Do** run canary and pink as full-bleed section grounds joined by a perforation row.",
+      "**Do** give documents a sheet lift and up to about 1.2 degrees of rotation, and keep controls flat.",
+      "**Do** mark state with a rubber stamp verb (CAPTURED, MISSING, SENT, VOID, RECEIVED), not a colored pill.",
+      "**Do** connect every new proof document to the custody thread with a `data-custody` anchor.",
+      "**Do** let every motion settle instantly under reduced motion."
+    ],
+    "donts": [
+      "**Don't** set headings, buttons or running copy in Courier Prime.",
+      "**Don't** use the base drop-out red or base carbon blue on the pink copy; both fail contrast there.",
+      "**Don't** use canary or pink as badges or thin accent bars, or as decorative pastel tints.",
+      "**Don't** add decorative color gradients, glass panels or glowing shadows; depth is paper on paper. Gradients that draw form furniture (ruled lines, perforation holes, strike-throughs) are part of the kit.",
+      "**Don't** add a second accent hue; red and blue are the only inks, and stamp green is reserved for the stamped verbs CAPTURED and RECEIVED and success status."
+    ]
+  }
+}
