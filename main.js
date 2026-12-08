@@ -276,18 +276,24 @@
     });
   }
 
-  /* ---------- One-shot reveals ---------- */
-  const once = (els, cls, opts = { threshold: 0.35 }) => {
-    if (reduce || !("IntersectionObserver" in window)) { els.forEach((el) => el.classList.add(cls)); return; }
+  /* ---------- Scroll reveals: play on entry, reset once fully off-screen, so they replay in either scroll direction ---------- */
+  const onView = (els, enter, leave, threshold) => {
     const io = new IntersectionObserver((entries) => {
-      entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add(cls); io.unobserve(e.target); } });
-    }, opts);
+      entries.forEach((e) => {
+        if (e.isIntersecting && e.intersectionRatio >= threshold) enter(e.target);
+        else if (!e.isIntersecting) leave(e.target);
+      });
+    }, { threshold: [0, threshold] });
     els.forEach((el) => io.observe(el));
   };
-  once($$(".ledger"), "is-drawn", { threshold: 0.25 });
-  once($$(".entry"), "is-in", { threshold: 0.6 });
-  once($$(".sheets"), "is-fanned", { threshold: 0.4 });
-  once($$(".void-sheet"), "is-struck", { threshold: 0.5 });
+  const reveal = (els, cls, threshold = 0.35) => {
+    if (reduce || !("IntersectionObserver" in window)) { els.forEach((el) => el.classList.add(cls)); return; }
+    onView(els, (el) => el.classList.add(cls), (el) => el.classList.remove(cls), threshold);
+  };
+  reveal($$(".ledger"), "is-drawn", 0.25);
+  reveal($$(".entry"), "is-in", 0.6);
+  reveal($$(".sheets"), "is-fanned", 0.4);
+  reveal($$(".void-sheet"), "is-struck", 0.5);
 
   /* ---------- Vault drawer ---------- */
   const vault = [
@@ -354,10 +360,15 @@
     };
     render(boxes.captured, 139, false);
     render(boxes.missing, 3, false);
-    const seenIO = "IntersectionObserver" in window && new IntersectionObserver((es) => {
-      es.forEach((e) => { if (e.isIntersecting) { render(boxes.captured, 139, true); render(boxes.missing, 3, true); seenIO.disconnect(); } });
-    }, { threshold: 0.4 });
-    seenIO && seenIO.observe(board);
+    if (!reduce && "IntersectionObserver" in window) {
+      let shown = false;
+      onView([board], () => {
+        if (shown) return;
+        shown = true;
+        render(boxes.captured, Number(boxes.captured.dataset.value), true);
+        render(boxes.missing, Number(boxes.missing.dataset.value), true);
+      }, () => (shown = false), 0.4);
+    }
 
     const resolve = (row, how) => {
       const cell = row.lastElementChild;

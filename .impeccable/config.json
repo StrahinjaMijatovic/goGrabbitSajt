@@ -8,6 +8,24 @@
         "value": "georgia",
         "createdAt": "2026-12-07T13:52:20.330Z",
         "reason": "agent: same, lowercase match from index.html computed font"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-08T09:28:36.955Z",
+        "reason": "agent: flagged full-bleed sections inset text via .wrap gutter margins, and ledger entries sit under a hairline rule (22px inset from side rule on desktop); not boxed containers"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-08T09:28:47.374Z",
+        "reason": "agent: only colored shadow is the DESIGN.md 'Carbon button' offset blue cast (0 10px 22px -12px), and every .btn sits on light paper, not a dark page"
       }
     ]
   }
